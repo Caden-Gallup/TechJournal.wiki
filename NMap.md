@@ -9,12 +9,15 @@ Nmap, short for Network Mapper, is a free and open source tool used for vulnerab
 
 - Finding and exploiting vulnerabilities in a network.
 
+
 # Synax
 
 nmap (Target IP)
+
 
 # Example Scan
 
 Open your Kali linux Terminal and start your command with the line `sudo nmap`
 
 With your target IP in mind, figure out which type of scan you would like to go use on the target adress ([Link to Scans](https://www.stationx.net/nmap-cheat-sheet/) )
+
