@@ -19,5 +19,9 @@ nmap (Target IP)
 
 Open your Kali linux Terminal and start your command with the line `sudo nmap`
 
-With your target IP in mind, figure out which type of scan you would like to go use on the target adress ([Link to Scans](https://www.stationx.net/nmap-cheat-sheet/))
+With your target IP in mind, figure out which type of scan you would like to go use on the target adress ([Link to Scans]
+
+(https://www.stationx.net/nmap-cheat-sheet/))
+
+Example `sudo nmap -sS 10.0.16.96.8`
 
