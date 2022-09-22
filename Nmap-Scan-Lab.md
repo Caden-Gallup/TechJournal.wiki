@@ -1,0 +1,1 @@
+In this lab, we were tasked with scanning a network to identify open ports. We used a variety of scans to do this against the target network. This was our first lab using [[NMap]].
