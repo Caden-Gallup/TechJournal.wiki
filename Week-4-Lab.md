@@ -1,0 +1,1 @@
+In this lab, we used Volatility to analyze RAM data captured from a Windows XP machine. Using Volatility, we were introduced to its capabilities and tasked to find the hashes of a specific user from Firefox.
