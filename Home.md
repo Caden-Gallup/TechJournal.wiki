@@ -1,6 +1,7 @@
 # Welcome to Caden's Tech Journal!
 ## Course Journals
 * [[SEC110-F22]]
+* [[SYS140-F22]]
 
 ***
 
