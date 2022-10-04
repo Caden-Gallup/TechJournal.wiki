@@ -1,6 +1,6 @@
 # Popping Shells Lab
 
-### What we did
+## What we did
 In our lab today, we took the roles of two different individuals to obtain a shell on a remote system. We used ncat to get the Shell on a [[Windows 10]] Virtual Machine. The lab was to show us how an attacker would obtain a shell and how the attacker could decide which port to use and open the target's systems. This works if the victim is even on a Firewall. The victim would be tricked into opening a document or something else that would connect back to the attacker's Computer, giving them a shell to access their data.
 
 ## Basic Commands Used
